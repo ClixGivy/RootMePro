@@ -13,32 +13,32 @@ try:
     response = client.recv().decode()
     print("Réponse du serveur :", response)
 
-    equation = response.split("please:", 2)
-    x_un_equation = equation[1].split(".x²", 2)
-    x_deux_equation = equation[1].split(".x¹", 2)
-    racine_x_un = 0
+    # equation = response.split("please:", 2)
+    # x_un_equation = equation[1].split(".x²", 2)
+    # x_deux_equation = equation[1].split(".x¹", 2)
+    # racine_x_un = 0
 
-    if list(x_un_equation[0])[1] == "-":
-        racine_x_un = -sqrt(int(x_un_equation[0]))
-    else:
-        racine_x_un = sqrt(int(x_un_equation[0]))
+    # if list(x_un_equation[0])[1] == "-":
+    #     racine_x_un = -sqrt(int(x_un_equation[0]))
+    # else:
+    #     racine_x_un = sqrt(int(x_un_equation[0]))
 
-    print(
-        equation[1]
-    )
-    print(
-        x_un_equation[0]
-    )
+    # print(
+    #     equation[1]
+    # )
+    # print(
+    #     x_un_equation[0]
+    # )
 
-    print(
-        "racine : ", racine_x_un
-    )
+    # print(
+    #     "racine : ", racine_x_un
+    # )
     
 
-    print(
-        x_deux_equation[0][:1]
-        # x_deux_equation[0], ", racine : ", sqrt(int(x_deux_equation[0]))
-    )
+    # print(
+    #     x_deux_equation[0][:1]
+    #     x_deux_equation[0], ", racine : ", sqrt(int(x_deux_equation[0]))
+    # )
 
     # message = base64.b64decode(reponseNettoye[1])
 
